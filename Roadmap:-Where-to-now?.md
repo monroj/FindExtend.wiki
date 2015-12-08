@@ -10,4 +10,4 @@
 
 * Preserve the results from a user's past search term(s) so the results remain when the popup is reopened and until a new term is searched;
 
-* Preview number of links to each type of file (powerpoint, pdf, word doc, etc).
+* Preview number of links to each type of file (powerpoint, pdf, word doc, etc) on the current page.
